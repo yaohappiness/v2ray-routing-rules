@@ -13,4 +13,20 @@
 #   geoip:198.51.100.0/24
 # ============================================================
 
-# 暂无自定义直连条目
+# 常见 PT 站
+geosite:category-pt
+
+# oh-my-rime 输入法
+domain:mintimate.cc
+
+# 木易跟打器作者
+domain:owenyang.top
+
+# 深言达意 – 找词找句
+domain:shenyandayi.com
+
+# Steam 共享账号
+domain:zuhaoguanjia.com
+
+# 盗版游戏
+domain:ddge.vip
