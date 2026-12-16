@@ -39,6 +39,54 @@
   {
     "type": "field",
     "domain": [
+      "geosite:category-pt"
+    ],
+    "outboundTag": "direct",
+    "remarks": "直连 geosite:category-pt"
+  },
+  {
+    "type": "field",
+    "domain": [
+      "domain:mintimate.cc"
+    ],
+    "outboundTag": "direct",
+    "remarks": "直连 domain:mintimate.cc"
+  },
+  {
+    "type": "field",
+    "domain": [
+      "domain:owenyang.top"
+    ],
+    "outboundTag": "direct",
+    "remarks": "直连 domain:owenyang.top"
+  },
+  {
+    "type": "field",
+    "domain": [
+      "domain:shenyandayi.com"
+    ],
+    "outboundTag": "direct",
+    "remarks": "直连 domain:shenyandayi.com"
+  },
+  {
+    "type": "field",
+    "domain": [
+      "domain:zuhaoguanjia.com"
+    ],
+    "outboundTag": "direct",
+    "remarks": "直连 domain:zuhaoguanjia.com"
+  },
+  {
+    "type": "field",
+    "domain": [
+      "domain:ddge.vip"
+    ],
+    "outboundTag": "direct",
+    "remarks": "直连 domain:ddge.vip"
+  },
+  {
+    "type": "field",
+    "domain": [
       "geosite:cn"
     ],
     "outboundTag": "direct",
