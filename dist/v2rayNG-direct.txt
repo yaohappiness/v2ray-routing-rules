@@ -1,3 +1,4 @@
+geosite:category-entertainment@cn,
 geosite:category-pt,
 domain:mintimate.cc,
 domain:owenyang.top,

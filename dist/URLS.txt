@@ -29,9 +29,9 @@ Xray / V2Ray 核心 routing 片段：https://cdn.jsdelivr.net/gh/yaohappiness/v2
 
 - 阻止（lists/block.txt）：域名 1 条，IP 0 条
 - 代理（lists/proxy.txt）：域名 1 条，IP 1 条
-- 直连（lists/direct.txt）：域名 6 条，IP 0 条
+- 直连（lists/direct.txt）：域名 7 条，IP 0 条
 - 预置（lists/preset.txt）：域名 7 条，IP 37 条（只写进 v2rayN 与 Xray 产物）
 - 额外规则（extra/block.json）：1 条
 - 额外规则（extra/proxy.json）：0 条
 - 额外规则（extra/direct.json）：1 条
-- 合计：v2rayN 产物 56 条规则，v2rayNG 产物 11 条规则
+- 合计：v2rayN 产物 57 条规则，v2rayNG 产物 12 条规则

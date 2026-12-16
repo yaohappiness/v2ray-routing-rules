@@ -39,6 +39,14 @@
   {
     "type": "field",
     "domain": [
+      "geosite:category-entertainment@cn"
+    ],
+    "outboundTag": "direct",
+    "remarks": "直连 geosite:category-entertainment@cn"
+  },
+  {
+    "type": "field",
+    "domain": [
       "geosite:category-pt"
     ],
     "outboundTag": "direct",
