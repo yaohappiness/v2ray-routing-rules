@@ -1,0 +1,34 @@
+[
+  {
+    "port": "443",
+    "network": "udp",
+    "outboundTag": "block"
+  },
+  {
+    "type": "field",
+    "domain": [
+      "geosite:category-ads-all"
+    ],
+    "outboundTag": "block"
+  },
+  {
+    "type": "field",
+    "domain": [
+      "geosite:google"
+    ],
+    "outboundTag": "proxy"
+  },
+  {
+    "type": "field",
+    "ip": [
+      "geoip:telegram"
+    ],
+    "outboundTag": "proxy"
+  },
+  {
+    "protocol": [
+      "bittorrent"
+    ],
+    "outboundTag": "direct"
+  }
+]

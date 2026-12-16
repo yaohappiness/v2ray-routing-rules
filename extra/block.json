@@ -1,0 +1,10 @@
+{
+  "before": [
+    {
+      "network": "udp",
+      "port": "443",
+      "remarks": "阻止 QUIC（UDP 443），强制回落 TCP，避免 UDP 打洞失败"
+    }
+  ],
+  "after": []
+}

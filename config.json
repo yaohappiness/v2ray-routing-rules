@@ -1,0 +1,8 @@
+{
+  "domainStrategy": "AsIs",
+  "domainMatcher": "hybrid",
+  "defaultOutbound": "proxy",
+  "includeRemarks": true,
+  "v2rayngTrailingComma": true,
+  "repo": ""
+}

@@ -1,0 +1,36 @@
+# 路由规则地址与统计
+
+本文件由 scripts/build.py 自动生成，请勿手工修改。
+
+## 仓库
+
+<你的用户名>/<仓库名>
+
+## v2rayN 规则集地址（支持 URL 订阅，自动更新）
+
+https://cdn.jsdelivr.net/gh/<你的用户名>/<仓库名>@main/dist/v2rayN-routing.json
+
+https://raw.githubusercontent.com/<你的用户名>/<仓库名>/main/dist/v2rayN-routing.json
+（上面第一条走 jsDelivr 加速，打不开时用第二条 GitHub 原始地址）
+
+## v2rayNG 粘贴地址（复制内容后粘贴到 App 里，v2rayNG 不支持拉取 URL）
+
+阻止：https://cdn.jsdelivr.net/gh/<你的用户名>/<仓库名>@main/dist/v2rayNG-block.txt
+代理：https://cdn.jsdelivr.net/gh/<你的用户名>/<仓库名>@main/dist/v2rayNG-proxy.txt
+直连：https://cdn.jsdelivr.net/gh/<你的用户名>/<仓库名>@main/dist/v2rayNG-direct.txt
+
+## 其它产物
+
+v2rayNG 完整规则数组：https://cdn.jsdelivr.net/gh/<你的用户名>/<仓库名>@main/dist/v2rayNG-custom-rules.json
+Xray / V2Ray 核心 routing 片段：https://cdn.jsdelivr.net/gh/<你的用户名>/<仓库名>@main/dist/xray-routing.json
+
+## 本次统计
+
+- 阻止（lists/block.txt）：域名 1 条，IP 0 条
+- 代理（lists/proxy.txt）：域名 1 条，IP 1 条
+- 直连（lists/direct.txt）：域名 0 条，IP 0 条
+- 预置（lists/preset.txt）：域名 7 条，IP 37 条（只写进 v2rayN 与 Xray 产物）
+- 额外规则（extra/block.json）：1 条
+- 额外规则（extra/proxy.json）：0 条
+- 额外规则（extra/direct.json）：1 条
+- 合计：v2rayN 产物 50 条规则，v2rayNG 产物 5 条规则

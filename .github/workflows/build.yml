@@ -1,0 +1,53 @@
+name: 生成路由规则
+
+# 什么时候跑：改动了列表 / 额外规则 / 脚本，或手动点一下
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "lists/**"
+      - "extra/**"
+      - "scripts/**"
+      - "config.json"
+      - ".github/workflows/build.yml"
+  pull_request:
+    paths:
+      - "lists/**"
+      - "extra/**"
+      - "scripts/**"
+      - "config.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: 校验并生成 dist
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 准备 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 校验并生成产物（严格模式）
+        run: python scripts/build.py --strict
+
+      - name: 提交产物
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain dist)" ]; then
+            git add dist
+            git commit -m "chore: 自动更新 dist 产物"
+            git push
+            echo "已提交新的产物。"
+          else
+            echo "产物没有变化，跳过提交。"
+          fi

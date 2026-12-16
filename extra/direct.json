@@ -1,0 +1,11 @@
+{
+  "before": [
+    {
+      "protocol": [
+        "bittorrent"
+      ],
+      "remarks": "BT / PT 流量直连，避免占满代理带宽"
+    }
+  ],
+  "after": []
+}

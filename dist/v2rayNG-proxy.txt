@@ -1,0 +1,2 @@
+geosite:google,
+geoip:telegram,
