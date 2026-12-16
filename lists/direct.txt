@@ -13,6 +13,13 @@
 #   geoip:198.51.100.0/24
 # ============================================================
 
+# entertainment 包含游戏、音乐、视频、播客等内容
+#
+# 注意和 category-entertainment-cn 的区别
+# @cn 是属性，用在境外，但在中国大陆境内设有接入点的域名和服务
+# -cn 是分类，表示国内网站和服务的合集
+geosite:category-entertainment@cn
+
 # 常见 PT 站
 geosite:category-pt
 
